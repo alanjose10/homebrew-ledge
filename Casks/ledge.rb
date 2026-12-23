@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "ledge" do
-  version "0.1.1"
-  sha256 "ad423844f0234709a2c885c61828af76a833b3f634d668e815c98d1d44f38e8e"
+  version "0.2.0"
+  sha256 "eca8d5831ce49f8c9970385bc6049d349548c4337e38234c6551f43767086c24"
 
   url "https://github.com/alanjose10/ledge/releases/download/v#{version}/Ledge-#{version}.zip"
   name "Ledge"
